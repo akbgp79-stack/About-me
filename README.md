@@ -15,6 +15,15 @@ Currently improving my skills in advanced SQL and dashboard development.
 - 📍 Based in Bhagalpur, Bihar
 - 🎯 Goal: To become a Professional Data Analyst
 
+</td>
+
+<td width="300px">
+<img src="https://github.com/akbgp79-stack/About-me/blob/71112e5859b7173b9574d70097d969b25474c479/Screenshot%202026-03-01%20143657.png" width="100%" />
+</td>
+
+</tr>
+</table>
+
 ---
 
 ### 🔗 Connect with me
