@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Aman Kumar</h1>
 <h3 align="center">Aspiring Data Analyst | SQL | Excel | Power BI | Tally</h3>
-
+https://raw.githubusercontent.com/akbgp79-stack/About-me/main/dashboard.png
 ---
 
 ### 👨‍💻 About Me
