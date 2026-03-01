@@ -4,6 +4,10 @@
 ---
 
 ### 👨‍💻 About Me
+<table>
+<tr>
+
+<td width="65%">
 - Hi, I'm **Aman Kumar**, an aspiring **Data Analyst** passionate about turning data into meaningful insights.  
 I have hands-on experience in **Excel, SQL, Power BI, and MIS Reporting**.  
 Currently improving my skills in advanced SQL and dashboard development.
