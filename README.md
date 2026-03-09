@@ -23,7 +23,8 @@ Currently improving my skills in advanced SQL and dashboard development.
 </td>
 
 <td width="35%">
-<img src="https://raw.githubusercontent.com/akbgp79-stack/About-me/main/Screenshot%202026-03-01%20143657.png" width="230px" style="border-radius:10px;" />
+<img src="https://github.com/akbgp79-stack/US-Big-Market-Sales-Dashboard/blob/acaa861495879323cc68890c08f881da60b51341/Screenshot%202026-03-09%20154202.png" alt="image description" width="800">
+
 </td>
 
 </tr>
